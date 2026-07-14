@@ -36,12 +36,12 @@ The dataset contains **303 patient records** with **13 clinical features** commo
 
 ## Project Structure
 
-```
+```text
 01-Heart-disease-prediction
 │
 ├── heart+disease/
 │   └── processed.cleveland.data
-│tentReference[oaicite:1]{index=1}
+│
 ├── heart_disease_prediction.ipynb
 └── README.md
 ```
