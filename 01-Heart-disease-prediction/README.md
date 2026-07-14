@@ -10,10 +10,11 @@ The project focuses on building an interpretable Decision Tree classifier while 
 
 This project uses the **Cleveland Heart Disease** dataset from the UCI Machine Learning Repository.
 
-- Dataset: Cleveland Heart Disease Dataset
-- Source: : contentReference[oaicite:0]{index=0}
 
-The dataset contains **303 patient records** with **13 commonly used clinical features** for heart disease classification. The target variable indicates the presence or absence of heart disease. : contentReference[oaicite:1]{index=1}
+- **Dataset:** Cleveland Heart Disease Dataset
+- **Source:** https://archive.ics.uci.edu/dataset/45/heart+disease
+
+The dataset contains **303 patient records** with **13 clinical features** commonly used for heart disease classification. The target variable indicates the presence or absence of heart disease.
 
 ---
 
@@ -40,7 +41,7 @@ The dataset contains **303 patient records** with **13 commonly used clinical fe
 │
 ├── heart+disease/
 │   └── processed.cleveland.data
-│
+│tentReference[oaicite:1]{index=1}
 ├── heart_disease_prediction.ipynb
 └── README.md
 ```
